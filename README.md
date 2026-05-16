@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Anna Fang!
 
-<!--
-**annafang05-dev/annafang05-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Rochester interested in AI systems, data engineering, and retrieval-augmented generation.
 
-Here are some ideas to get you started:
+## Technical Interests
+- Retrieval-Augmented Generation
+- NLP and LLM Evaluation
+- Data Pipelines
+- Web Scraping
+- Full-Stack AI Applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Multi-source RAG Research Pipeline
+- Political Location Data Scraper
+- Career Copilot App
+
+## Tech Stack
+Python, Java, C, React, Next.js, Flask, FAISS, Supabase, Selenium, BeautifulSoup, OpenAI API, Hugging Face
